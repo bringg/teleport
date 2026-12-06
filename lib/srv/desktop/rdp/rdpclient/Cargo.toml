@@ -31,7 +31,7 @@ iso7816-tlv = "0.4.4"
 log = "0.4.29"
 rand = { version = "0.9.4", features = ["os_rng"] }
 rdp-decoder = { path = "../decoder" }
-rsa = "0.9.10"
+rsa = "0.10.0"
 sspi = { version = "0.16.1", features = ["network_client"] }
 tokio = { version = "1.52", features = ["full"] }
 tokio-boring = { git = "https://github.com/gravitational/boring", rev = "99897308abb5976ea05625b8314c24b16eebb01b", optional = true }
